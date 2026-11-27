@@ -22,3 +22,4 @@ npx serve frontend
 - Includes pagination, filtering, sorting, Bearer token authentication (`POST /auth/token`), input validation, centralized error handling, and integration tests.
 
 See [`backend/README.md`](backend/README.md) for setup, API documentation, and `curl` examples.
+# Osumare-Marketing-Solutions
