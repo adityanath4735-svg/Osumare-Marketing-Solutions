@@ -1,25 +1,44 @@
 # Osumare Marketing Solutions — Engineering Assignments
 
-This repository contains both the **Front-End** and **Back-End** engineering assignments for Osumare Marketing Solutions.
+A full-stack submission for **Osumare Marketing Solutions**, combining a responsive **Real Estate Digital Marketing Landing Page** and an **Express.js RESTful Tasks API**.
 
-## 1. Front-End: Responsive Real Estate Landing Page (`/frontend`)
+---
 
-- Built with semantic **HTML5**, modular **CSS3** (custom properties, CSS Grid & Flexbox), and vanilla **ES6+ JavaScript**.
-- Responsive across desktop, tablet, and mobile viewports.
-- Accessible (WCAG 2.1 AA landmarks, skip-to-content link, keyboard-navigable FAQ accordion, testimonial carousel, accessible modal, and form validation).
-- Optimized vector SVG assets with lazy loading for below-the-fold media.
+## Project Brief & Highlights
 
-### Preview Locally
-Open `frontend/index.html` in any modern browser, or serve the `frontend/` directory with a static server:
+### 1. Front-End: Responsive Real Estate Landing Page (`frontend/`)
+- **Pixel-Faithful & Responsive**: Built with semantic HTML5 and modular CSS3 (CSS custom properties, Grid, Flexbox) adapting cleanly across desktop, tablet, and mobile viewports.
+- **Interactive UI**: Vanilla ES6+ JavaScript powering the single-open FAQ accordion, testimonial carousel, accessible video preview modal (`Escape` + focus management), and client-side contact form validation.
+- **Performance & Accessibility (WCAG 2.1 AA)**: Skip-to-content link, ARIA landmarks/states, keyboard navigation, `:focus-visible` rings, `prefers-reduced-motion` support, and 16 lightweight SVG assets with `loading="lazy"` on below-the-fold media.
+
+### 2. Back-End: Express.js Tasks RESTful API (`backend/`)
+- **In-Memory CRUD**: `GET /tasks`, `GET /tasks/:id`, `POST /tasks`, `PUT /tasks/:id`, `DELETE /tasks/:id`.
+- **Validation & Error Handling**: Strict payload/query validation (`400`), resource not-found (`404`), malformed JSON handling, and centralized error middleware (`500`).
+- **Bonus Features**:
+  - **Pagination** (`page`, `limit`, `total`, `totalPages`, `hasNextPage`, `hasPrevPage`)
+  - **Filtering & Sorting** (`status`, `priority`, `search`, `sortBy`, `order`)
+  - **Bearer Token Authentication** (`POST /auth/token` issuing HMAC-SHA256 tokens protecting `POST`, `PUT`, `DELETE`)
+- **Automated Tests**: 12 integration tests using Node's built-in test runner (`node --test`).
+
+---
+
+## Quick Start
+
 ```bash
-npx serve frontend
+# 1. Install backend dependencies
+cd backend && npm install && cd ..
+
+# 2. Start the server (serves Landing Page at / and API at /tasks)
+npm start
+
+# 3. Run all 12 API integration tests
+npm test
 ```
 
-## 2. Back-End: Express.js Tasks RESTful API (`/backend`)
+Once running on `http://localhost:4000`:
+- **Landing Page**: `http://localhost:4000/`
+- **Tasks API**: `http://localhost:4000/tasks`
+- **API Overview**: `http://localhost:4000/api`
+- **Health Check**: `http://localhost:4000/health`
 
-- Built with **Node.js** and **Express.js** using an in-memory task store.
-- Full CRUD endpoints (`GET /tasks`, `GET /tasks/:id`, `POST /tasks`, `PUT /tasks/:id`, `DELETE /tasks/:id`).
-- Includes pagination, filtering, sorting, Bearer token authentication (`POST /auth/token`), input validation, centralized error handling, and integration tests.
-
-See [`backend/README.md`](backend/README.md) for setup, API documentation, and `curl` examples.
-# Osumare-Marketing-Solutions
+See [`backend/README.md`](backend/README.md) for full API documentation and `curl` examples.
