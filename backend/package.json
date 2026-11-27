@@ -1,0 +1,17 @@
+{
+  "name": "osumare-tasks-api",
+  "version": "1.0.0",
+  "description": "RESTful Task Management API built with Node.js and Express.js using in-memory storage.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["express", "rest-api", "tasks", "nodejs"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

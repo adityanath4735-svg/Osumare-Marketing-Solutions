@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" fill="none">
+  <circle cx="290" cy="70" r="24" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="3"/>
+  <polyline points="290,56 290,70 299,76" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Whiteboard -->
+  <line x1="210" y1="220" x2="210" y2="365" stroke="#475569" stroke-width="6"/>
+  <line x1="370" y1="220" x2="370" y2="365" stroke="#475569" stroke-width="6"/>
+  <rect x="172" y="102" width="236" height="134" rx="6" fill="#60A5FA" stroke="#334155" stroke-width="5"/>
+  <text x="290" y="162" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">We Are</text>
+  <text x="290" y="190" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Expert</text>
+  <!-- Presenter -->
+  <circle cx="420" cy="134" r="14" fill="#FDBA74"/>
+  <path d="M408 132C408 122 422 117 432 124L432 134Z" fill="#60A5FA"/>
+  <path d="M398 152H442L448 228H396Z" fill="#CBD5E1"/>
+  <path d="M402 228L392 360H412L420 264L428 360H446L438 228Z" fill="#64748B"/>
+  <!-- Plant -->
+  <rect x="444" y="330" width="28" height="34" rx="3" fill="#60A5FA"/>
+  <ellipse cx="458" cy="312" rx="14" ry="20" fill="#93C5FD"/>
+</svg>

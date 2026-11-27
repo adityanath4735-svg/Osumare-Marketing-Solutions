@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 58" fill="none">
+  <circle cx="28" cy="29" r="21" stroke="#F48FB1" stroke-width="2.5" opacity="0.7"/>
+  <circle cx="31" cy="27" r="18" stroke="#64B5F6" stroke-width="2.5" opacity="0.8"/>
+  <circle cx="26" cy="31" r="16" stroke="#AED581" stroke-width="2.2" opacity="0.85"/>
+  <circle cx="29" cy="29" r="13" stroke="#FFB74D" stroke-width="2"/>
+  <text x="58" y="34" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2937">sumare</text>
+  <text x="58" y="45" font-family="Inter, Arial, sans-serif" font-size="7.5" fill="#6B7280">Courage, Collaboration &amp; Change...</text>
+</svg>

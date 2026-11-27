@@ -1,0 +1,12 @@
+{
+  "name": "osumare-marketing-solution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Osumare Marketing Solutions Front-End & Back-End Engineering Assignments",
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "test": "npm --prefix backend test",
+    "frontend": "npx serve frontend"
+  }
+}

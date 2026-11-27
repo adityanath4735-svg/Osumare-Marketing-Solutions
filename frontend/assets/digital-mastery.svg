@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" fill="none">
+  <circle cx="110" cy="110" r="36" fill="#E5E7EB"/>
+  <circle cx="165" cy="145" r="20" fill="#E5E7EB"/>
+  <circle cx="385" cy="220" r="34" fill="#E5E7EB"/>
+  <rect x="85" y="295" width="320" height="6" rx="3" fill="#9CA3AF"/>
+  <!-- Plant -->
+  <rect x="92" y="232" width="32" height="36" rx="4" fill="#374151"/>
+  <path d="M108 232V172" stroke="#1F2937" stroke-width="3"/>
+  <ellipse cx="94" cy="196" rx="14" ry="8" transform="rotate(-25 94 196)" fill="#60A5FA"/>
+  <ellipse cx="122" cy="184" rx="14" ry="8" transform="rotate(25 122 184)" fill="#93C5FD"/>
+  <!-- Upward Blue Arrow -->
+  <path d="M85 295C180 285 250 220 295 105L274 96L334 54L365 125L342 117C294 252 215 295 85 295Z" fill="#60A5FA"/>
+  <!-- Person -->
+  <circle cx="326" cy="138" r="14" fill="#FCA5A5"/>
+  <path d="M312 135C312 125 325 120 336 127C339 131 339 136 336 138L312 135Z" fill="#1E293B"/>
+  <path d="M312 154L345 162L332 214L300 206Z" fill="#334155"/>
+  <path d="M300 206L278 292H300L318 225L342 292H366L334 210Z" fill="#1E293B"/>
+  <circle cx="372" cy="140" r="14" fill="#FFFFFF" stroke="#60A5FA" stroke-width="2"/>
+  <polyline points="366,140 371,145 379,135" stroke="#0078FF" stroke-width="2.5" fill="none"/>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 796 538" fill="none">
+  <path d="M90 360C50 260 120 150 220 180C320 210 380 120 490 125C610 130 690 220 660 340C630 430 140 430 90 360Z" fill="#E6EAEE"/>
+  <path d="M230 85C230 68 248 56 266 61C275 46 297 44 310 56C325 52 342 64 342 80C342 83 341 85 340 85H230Z" fill="#DCE3EC"/>
+  <path d="M620 165C620 152 634 143 647 147C655 136 672 135 682 144C694 141 707 150 707 163C707 164 706 165 706 165H620Z" fill="#DCE3EC"/>
+
+  <!-- Ground & Pathway -->
+  <path d="M40 398C160 375 340 380 490 398C620 412 720 392 760 412C720 442 540 450 420 445C250 438 90 455 30 430Z" fill="#737B84"/>
+  <path d="M120 450C250 420 410 425 530 400C490 445 360 475 210 482C140 485 85 470 120 450Z" fill="#FFFFFF"/>
+
+  <!-- House Structure -->
+  <polygon points="365,248 495,148 625,248" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="495,148 625,248 642,238 505,134" fill="#1E293B"/>
+  <polyline points="376,248 495,156 614,248" stroke="#60A5FA" stroke-width="6" fill="none"/>
+
+  <rect x="380" y="248" width="230" height="148" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <rect x="610" y="248" width="26" height="148" fill="#1E293B"/>
+
+  <!-- Upper & Lower Windows -->
+  <rect x="398" y="266" width="28" height="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <rect x="398" y="280" width="28" height="12" fill="#334155"/>
+  <rect x="476" y="266" width="28" height="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <rect x="476" y="280" width="28" height="12" fill="#334155"/>
+  <rect x="556" y="266" width="28" height="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <rect x="556" y="280" width="28" height="12" fill="#334155"/>
+
+  <rect x="476" y="314" width="28" height="30" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <rect x="476" y="324" width="28" height="10" fill="#334155"/>
+  <rect x="556" y="314" width="28" height="30" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <rect x="556" y="324" width="28" height="10" fill="#334155"/>
+
+  <!-- Porch & Garage -->
+  <rect x="378" y="348" width="212" height="10" fill="#60A5FA"/>
+  <rect x="388" y="358" width="38" height="38" fill="#1E293B"/>
+  <rect x="445" y="362" width="44" height="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <line x1="467" y1="362" x2="467" y2="396" stroke="#1E293B" stroke-width="2"/>
+  <line x1="445" y1="379" x2="489" y2="379" stroke="#1E293B" stroke-width="2"/>
+
+  <rect x="515" y="362" width="44" height="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <line x1="537" y1="362" x2="537" y2="396" stroke="#1E293B" stroke-width="2"/>
+  <line x1="515" y1="379" x2="559" y2="379" stroke="#1E293B" stroke-width="2"/>
+
+  <polygon points="595,318 742,318 762,344 595,344" fill="#1E293B"/>
+  <rect x="595" y="344" width="147" height="52" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <rect x="615" y="350" width="115" height="46" fill="#7FB3F5" stroke="#1E293B" stroke-width="2"/>
+  <line x1="615" y1="362" x2="730" y2="362" stroke="#3B82F6" stroke-width="1.5"/>
+  <line x1="615" y1="374" x2="730" y2="374" stroke="#3B82F6" stroke-width="1.5"/>
+  <line x1="615" y1="386" x2="730" y2="386" stroke="#3B82F6" stroke-width="1.5"/>
+
+  <!-- Signpost -->
+  <polygon points="122,428 128,84 138,72 148,84 152,428" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="82,118 424,118 408,138 92,138" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+
+  <!-- Chains -->
+  <line x1="205" y1="138" x2="205" y2="178" stroke="#1E293B" stroke-width="3" stroke-dasharray="6 4"/>
+  <line x1="365" y1="138" x2="365" y2="178" stroke="#1E293B" stroke-width="3" stroke-dasharray="6 4"/>
+
+  <!-- Hanging Sign -->
+  <rect x="180" y="176" width="210" height="104" rx="4" fill="#263238" stroke="#60A5FA" stroke-width="4"/>
+  <text x="285" y="220" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">We Need</text>
+  <text x="285" y="252" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Marketing</text>
+
+  <!-- Bushes -->
+  <path d="M52 440C65 418 92 420 104 432C118 412 148 415 162 435C180 422 204 432 212 446H52Z" fill="#263238"/>
+</svg>
